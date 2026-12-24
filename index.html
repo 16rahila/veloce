@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#e5e5e5" />
+    <meta
+      name="description"
+      content="Meet Veloce 01. A limited-edition carbon-plated running shoe made for the city."
+    />
+    <title>Veloce 01 — Built for the long way home</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Bebas+Neue&family=Space+Mono:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="announcement">
+      <span>INDEPENDENT RUNNING EQUIPMENT</span><span>DROP 001 / 500 PAIRS</span
+      ><span>MADE FOR THE MILES AHEAD ↗</span>
+    </div>
+    <header class="header">
+      <a class="wordmark" href="#top" aria-label="Veloce home"
+        >VE<span>LO</span>CE<span class="wordmark-dot">.</span></a
+      >
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="#product">THE SHOE</a><a href="#technology">THE DETAILS</a
+        ><a href="#size-guide">SIZE GUIDE</a>
+      </nav>
+      <div class="header-actions">
+        <span class="header-edition">EST. FOR THE EVERYDAY</span
+        ><button class="bag-button" id="bagButton" aria-label="Open bag">
+          BAG <span id="bagCount">0</span>
+          <span aria-hidden="true">↗</span></button
+        ><button
+          class="menu-button"
+          id="menuButton"
+          aria-expanded="false"
+          aria-controls="mobileNav"
+          aria-label="Open menu"
+        >
+          <span></span><span></span>
+        </button>
+      </div>
+    </header>
+    <nav
+      id="mobileNav"
+      class="mobile-nav"
+      aria-label="Mobile navigation"
+      hidden
+    >
+      <a href="#product">THE SHOE <span>↗</span></a
+      ><a href="#technology">THE DETAILS <span>↗</span></a
+      ><a href="#size-guide">SIZE GUIDE <span>↗</span></a>
+    </nav>
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-top">
+          <span>PERFORMANCE, IN MOTION.</span
+          ><span>01 / 01 &nbsp;—&nbsp; THE FIRST DROP</span>
+        </div>
+        <div class="hero-heading">
+          <h1 id="hero-title">THE CITY<br /><span>IS YOURS.</span></h1>
+          <div class="hero-side">
+            <span class="asterisk">✳</span>
+            <p>For early starts, late finishes, and every mile in between.</p>
+            <a href="#product" class="text-link"
+              >EXPLORE THE SHOE <span>↗</span></a
+            >
+          </div>
+        </div>
+        <div class="hero-image-wrap">
+          <div class="image-label">
+            <span>VELOCE / 01</span><span>CARBON-PLATED<br />ROAD RUNNER</span>
+          </div>
+          <img
+            src="shoe.png"
+            alt="Veloce 01 running shoe in off-white with a black carbon sole and red heel detail"
+          /><span class="image-stamp"
+            >01<br /><small>THE FIRST<br />OF ITS KIND</small></span
+          >
+          <div class="hero-image-bottom">
+            <span>DESIGNED FOR THE LONG WAY HOME.</span
+            ><span>SCROLL TO EXPLORE ↓</span>
+          </div>
+        </div>
+        <div class="hero-caption">
+          <span>001 / 500</span>
+          <p>A little more road. A little less ordinary.</p>
+          <a href="#product">MEET VELOCE 01 <span>↗</span></a>
+        </div>
+      </section>
+      <div class="ticker" aria-hidden="true">
+        <span>BUILT FOR THE LONG WAY HOME</span><b>✳</b
+        ><span>LIGHT ON YOUR FEET</span><b>✳</b
+        ><span>FAST ON YOUR OWN TERMS</span><b>✳</b>
+      </div>
+      <section class="intro section-pad" id="product">
+        <div class="section-kicker">
+          <span>01 / THE SHOE</span><span>THE FIRST DROP</span>
+        </div>
+        <div class="intro-grid">
+          <h2>ONE SHOE.<br />ALL <em>ROADS.</em></h2>
+          <div>
+            <p class="lead">Meet your new reason to take the long way home.</p>
+            <p>
+              Veloce 01 brings race-day thinking to everyday miles. A responsive
+              carbon plate, a breathable knit upper, and a soft landing
+              underfoot. Built to keep up, wherever the pavement takes you.
+            </p>
+            <a class="text-link" href="#technology"
+              >GET INTO THE DETAILS <span>↗</span></a
+            >
+          </div>
+        </div>
+      </section>
+      <section class="product section-pad" aria-labelledby="product-title">
+        <div class="product-visual">
+          <div class="visual-top">
+            <span>VELOCE / PRODUCT 001</span
+            ><span id="visualCode">CLR. 01</span>
+          </div>
+          <img
+            id="productImage"
+            src="shoe.png"
+            alt="Veloce 01 in Concrete colorway"
+          />
+          <div class="visual-bottom">
+            <span>FIG. 01 — <span id="visualName">CONCRETE</span></span
+            ><span>ENGINEERED FOR FORWARD MOTION ↗</span>
+          </div>
+        </div>
+        <div class="product-info">
+          <div class="product-eyebrow">
+            <span>THE FIRST EDITION</span><span>● &nbsp; LIMITED RUN</span>
+          </div>
+          <h2 id="product-title">VELOCE 01</h2>
+          <div class="product-sub">
+            <span>CARBON-PLATED ROAD RUNNER</span><span>₹12,900</span>
+          </div>
+          <p class="product-description">
+            A daily runner with a little more ambition. Made for the city, ready
+            for wherever you take it.
+          </p>
+          <div class="option-heading">
+            <span>COLORWAY — <strong id="colorName">CONCRETE</strong></span
+            ><span id="colorIndex">01 / 03</span>
+          </div>
+          <div class="swatches" role="group" aria-label="Choose a colorway">
+            <button
+              class="swatch selected"
+              data-color="concrete"
+              aria-label="Concrete colorway"
+              aria-pressed="true"
+            >
+              <span></span></button
+            ><button
+              class="swatch"
+              data-color="stealth"
+              aria-label="Stealth colorway"
+              aria-pressed="false"
+            >
+              <span></span></button
+            ><button
+              class="swatch"
+              data-color="signal"
+              aria-label="Signal colorway"
+              aria-pressed="false"
+            >
+              <span></span>
+            </button>
+          </div>
+          <div class="option-heading size-heading">
+            <span>SELECT SIZE <strong> / UK</strong></span
+            ><a href="#size-guide">SIZE GUIDE ↗</a>
+          </div>
+          <div class="sizes" role="group" aria-label="Choose UK shoe size">
+            <button data-size="6">6</button><button data-size="7">7</button
+            ><button data-size="8" disabled aria-label="UK 8, out of stock">
+              8</button
+            ><button data-size="9">9</button><button data-size="10">10</button
+            ><button data-size="11" disabled aria-label="UK 11, out of stock">
+              11
+            </button>
+          </div>
+          <div class="size-note">
+            <span>UK SIZING</span><span≯ &nbsp; OUT OF STOCK</span>
+          </div>
+          <p id="sizeError" class="error" role="alert" hidden>
+            Please select an available size first.
+          </p>
+          <button class="add-button" id="addButton">
+            <span>ADD TO BAG</span><span>↗</span>
+          </button>
+          <div class="product-foot">
+            <span>COMPLIMENTARY SHIPPING</span><span>30-DAY RETURNS</span>
+          </div>
+        </div>
+      </section>
+      <section class="technology section-pad" id="technology">
+        <div class="section-kicker">
+          <span>02 / UNDER THE SURFACE</span
+          ><span>THE GOOD STUFF, EXPLAINED</span>
+        </div>
+        <div class="tech-heading">
+          <h2>THE WORK<br />IS IN THE <em>DETAILS.</em></h2>
+          <p>Nothing extra. Just the right ingredients for a better run.</p>
+        </div>
+        <div class="tech-grid">
+          <article>
+            <div class="tech-number">01 / PROPULSION <span>↗</span></div>
+            <div class="tech-illustration plate"><span></span></div>
+            <h3>CARBON PLATE</h3>
+            <p>
+              A full-length plate adds a snappy, propulsive feel to your stride,
+              from the first block to the last.
+            </p>
+            <div class="tech-spec">
+              FULL LENGTH <span> / </span> CARBON FIBER
+            </div>
+          </article>
+          <article>
+            <div class="tech-number">02 / BREATHABILITY <span>↗</span></div>
+            <div class="tech-illustration knit"><span></span></div>
+            <h3>KNIT UPPER</h3>
+            <p>
+              Lightweight engineered knit wraps the foot comfortably while
+              letting heat escape when the pace picks up.
+            </p>
+            <div class="tech-spec">
+              ENGINEERED <span> / </span> BREATHABLE KNIT
+            </div>
+          </article>
+          <article>
+            <div class="tech-number">03 / CUSHIONING <span>↗</span></div>
+            <div class="tech-illustration foam"><span></span></div>
+            <h3>NITROGEN FOAM</h3>
+            <p>
+              Soft landings, lively takeoffs. Nitrogen-infused foam keeps the
+              ride cushioned without weighing you down.
+            </p>
+            <div class="tech-spec">
+              NITRO-INFUSED <span> / </span> RESPONSIVE RIDE
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="manifesto">
+        <div>
+          <span>THE VELOCE APPROACH / 001</span>
+          <h2>RUN YOUR<br /><em>OWN CITY.</em></h2>
+          <p>There’s no perfect route. Just the one in front of you.</p>
+        </div>
+        <span class="manifesto-mark">V<span>.</span></span>
+      </section>
+      <section class="guide section-pad" id="size-guide">
+        <div class="section-kicker">
+          <span>03 / FIND YOUR FIT</span><span>SIZE GUIDE</span>
+        </div>
+        <div class="guide-grid">
+          <div>
+            <h2>GOOD RUNS<br />START <em>HERE.</em></h2>
+            <p>
+              Find your usual UK size below. If you’re between sizes, consider
+              going up for a little extra room.
+            </p>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <caption>
+                Veloce 01 size conversion
+              </caption>
+              <thead>
+                <tr>
+                  <th scope="col">UK</th>
+                  <th scope="col">6</th>
+                  <th scope="col">7</th>
+                  <th scope="col">8</th>
+                  <th scope="col">9</th>
+                  <th scope="col">10</th>
+                  <th scope="col">11</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">EU</th>
+                  <td>40</td>
+                  <td>41</td>
+                  <td>42</td>
+                  <td>43</td>
+                  <td>44</td>
+                  <td>45</td>
+                </tr>
+              </tbody>
+            </table>
+            <p class="guide-note">MEASURED FOR THE JOURNEY AHEAD. / UK → EU</p>
+          </div>
+        </div>
+      </section>
+      <section class="service-strip">
+        <div>
+          <span>01 / SHIPPING</span>
+          <p>Complimentary shipping on every pair.</p>
+        </div>
+        <div>
+          <span>02 / RETURNS</span>
+          <p>Not quite right? Returns within 30 days.</p>
+        </div>
+        <div>
+          <span>03 / THE DROP</span>
+          <p>Limited to 500 pairs. When they’re gone, they’re gone.</p>
+        </div>
+      </section>
+      <section class="newsletter section-pad" id="updates">
+        <div>
+          <span class="mono">04 / STAY IN THE LOOP</span>
+          <h2>GOOD THINGS<br />MOVE <em>FAST.</em></h2>
+          <p>
+            New drops, stories from the road, and the occasional note from us.
+            No noise.
+          </p>
+        </div>
+        <form id="signupForm">
+          <label for="email">GET THE NEXT DROP IN YOUR INBOX</label>
+          <div class="email-row">
+            <input
+              id="email"
+              type="email"
+              placeholder="Your email address"
+              autocomplete="email"
+              required
+            /><button type="submit" aria-label="Sign up for drop alerts">
+              ↗
+            </button>
+          </div>
+          <p id="signupMessage">A DEMO SIGNUP — NO EMAILS WILL BE SENT.</p>
+        </form>
+      </section>
+    </main>
+    <footer>
+      <div class="footer-main">
+        <a href="#top" class="footer-logo">VELOCE<span>.</span></a>
+        <div class="footer-nav">
+          <a href="#product">THE SHOE</a><a href="#technology">THE DETAILS</a
+          ><a href="#size-guide">SIZE GUIDE</a
+          ><a href="#updates">DROP ALERTS</a>
+        </div>
+        <p>MADE FOR THE MILES<br />THAT ARE YOURS.</p>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 VELOCE RUNNING CO.</span
+        ><span>INDEPENDENT BY DESIGN. ALWAYS IN MOTION.</span
+        ><a href="#top">BACK TO TOP ↑</a>
+      </div>
+    </footer>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <div class="drawer-backdrop" id="backdrop" hidden></div>
+    <aside
+      class="drawer"
+      id="drawer"
+      aria-labelledby="drawerTitle"
+      aria-hidden="true"
+      inert
+    >
+      <div class="drawer-head">
+        <h2 id="drawerTitle">YOUR BAG <span id="drawerCount">(0)</span></h2>
+        <button id="closeDrawer" aria-label="Close bag">✕</button>
+      </div>
+      <div id="bagContents"></div>
+      <p class="drawer-note">
+        This is a concept store. Checkout is not available.
+      </p>
+    </aside>
+  </body>
+</html>
